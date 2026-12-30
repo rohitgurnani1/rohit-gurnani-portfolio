@@ -7,7 +7,6 @@ export const siteConfig = {
     "AI Engineer and Software Developer building thoughtful products at the intersection of machine learning, developer tools, and human-centered design.",
   url: "https://rohit-gurnani-portfolio.vercel.app",
   email: "rohitgurnani233@gmail.com",
-  phone: "+1 (864) 478-3053",
   github: "https://github.com/rohitgurnani1",
   linkedin: "https://www.linkedin.com/in/rohitgurnani/",
   location: "College Station, Texas",

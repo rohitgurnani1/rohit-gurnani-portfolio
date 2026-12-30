@@ -23,7 +23,6 @@ export type ResumeProjectEntry = {
 
 export const resumeContact = {
   email: "rohitgurnani233@gmail.com",
-  phone: "+1 (864) 478-3053",
   location: "College Station, TX",
   linkedin: "https://www.linkedin.com/in/rohitgurnani/",
 };
