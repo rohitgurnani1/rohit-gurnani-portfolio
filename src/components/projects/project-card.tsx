@@ -29,19 +29,25 @@ export function ProjectCard({
         className,
       )}
     >
-      <div
-        className={cn(
-          "relative overflow-hidden bg-surface-alt",
-          compact ? "aspect-[16/8]" : "aspect-[16/10]",
-        )}
-      >
+      <div className="relative aspect-video overflow-hidden bg-surface-alt">
         <Image
           src={project.image}
-          alt=""
+          alt={project.screenshotAlt ?? ""}
           fill
+          loading={compact ? "lazy" : "eager"}
+          unoptimized={Boolean(project.screenshotAlt)}
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
           sizes="(max-width: 768px) 100vw, 50vw"
         />
+        {project.screenshotAlt && !project.comingSoon && (
+          <a
+            href={project.image}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Open full-size ${project.title} screenshot in a new tab`}
+            className="absolute inset-0 cursor-zoom-in focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-accent"
+          />
+        )}
         {project.comingSoon && (
           <div className="absolute inset-0 flex items-center justify-center bg-background/40 backdrop-blur-[2px]">
             <Badge variant="accent">Coming Soon</Badge>
@@ -84,7 +90,7 @@ export function ProjectCard({
           )}
         </div>
 
-        <div className={cn("flex flex-wrap gap-4", compact ? "mt-4" : "mt-6")}>
+        <div className={cn("flex flex-wrap gap-4 empty:hidden", compact ? "mt-4" : "mt-6")}>
           {project.githubUrl && (
             <Link
               href={project.githubUrl}

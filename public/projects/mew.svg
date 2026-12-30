@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="#1c1412">
+  <title>Mew — You and your cat, one page each.</title>
+  <path fill="#f4eee8" d="M0 0h1200v675H0z"/>
+  <path fill="#f8f3ef" d="M600 0h600v675H600z"/>
+  <path stroke="#d6c5bd" stroke-width="2" d="M600 0v675"/>
+  <path fill="#d63a4a" d="M1050 0h44v104l-22-16-22 16z"/>
+  <g text-anchor="middle" font-family="Georgia, serif">
+    <text x="300" y="353" font-size="152" letter-spacing="-7">mew</text>
+    <text x="300" y="421" font-family="system-ui, sans-serif" font-size="27" fill="#735c57">You and your cat, one page each.</text>
+    <text x="900" y="433" font-size="43" font-style="italic">
+      <tspan x="900">“i blinked slow.</tspan>
+      <tspan x="900" dy="54">that was the whole speech.”</tspan>
+    </text>
+  </g>
+  <path d="M804 307Q791 267 799 201Q802 189 813 198L858 234Q897 220 941 234L987 198Q998 189 1000 202Q1009 267 996 307C978 365 823 365 804 307Z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#f8f3ef" stroke-width="6" d="M840 282q16 15 32 0m55 0q16 15 32 0"/>
+    <path stroke="#1c1412" stroke-width="4" d="M816 301l-59-9m60 21-55 13m221-25 59-9m-60 21 55 13"/>
+  </g>
+  <path fill="#ef9a9d" d="M890 301q10-4 20 0l-10 10z"/>
+</svg>

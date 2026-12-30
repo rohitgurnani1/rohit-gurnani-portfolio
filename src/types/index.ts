@@ -4,6 +4,7 @@ export type Project = {
   description: string;
   longDescription?: string;
   image: string;
+  screenshotAlt?: string;
   techStack: string[];
   githubUrl?: string;
   liveUrl?: string;
